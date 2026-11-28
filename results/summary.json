@@ -1,0 +1,46 @@
+{
+  "n_samples": 768,
+  "feature_set": "A_du_8_thuoc_tinh",
+  "K": 3,
+  "k_suggestions": {
+    "Silhouette": 3,
+    "Davies_Bouldin": 5,
+    "Calinski_Harabasz": 2
+  },
+  "inertia_custom": 4294.539613360426,
+  "inertia_sklearn": 4294.539613360426,
+  "ARI_custom_vs_sklearn": 1.0,
+  "cluster_sizes": {
+    "0": 336,
+    "1": 248,
+    "2": 184
+  },
+  "evaluation_custom": {
+    "Silhouette": 0.19315660128217252,
+    "Davies_Bouldin": 1.8390978763145398,
+    "Calinski_Harabasz": 164.7251304165036,
+    "ARI": 0.1429506496237442,
+    "NMI": 0.10508769612522868,
+    "Homogeneity": 0.13938700359005396,
+    "Completeness": 0.08433513837742518,
+    "Rand_Index": 0.5600689917427205,
+    "Jaccard": 0.34201358913681557,
+    "Fowlkes_Mallows": 0.5218920823365096
+  },
+  "evaluation_sklearn": {
+    "Silhouette": 0.19315660128217252,
+    "Davies_Bouldin": 1.8390978763145398,
+    "Calinski_Harabasz": 164.7251304165036,
+    "ARI": 0.1429506496237442,
+    "NMI": 0.10508769612522868,
+    "Homogeneity": 0.13938700359005396,
+    "Completeness": 0.08433513837742518,
+    "Rand_Index": 0.5600689917427205,
+    "Jaccard": 0.34201358913681557,
+    "Fowlkes_Mallows": 0.5218920823365096
+  },
+  "pca_explained_variance": [
+    0.2906133344728138,
+    0.18424694966098373
+  ]
+}
